@@ -598,7 +598,7 @@
                     </div>
                 </article>
 
-                <!-- PROJECT 6: Rural Windmill & Lake Environment (windmill-final.mp4 + windmill-before.jpg) -->
+                <!-- PROJECT 6: Rural Windmill & Lake Environment (windmill-final.mp4 + windmill-before.mp4) -->
                 <article class="project-card studio-card rounded-2xl overflow-hidden flex flex-col" data-category="environments animation">
                     <div class="px-5 py-3.5 bg-studioElevated/60 border-b border-studioBorder flex flex-wrap items-center justify-between gap-2">
                         <span class="text-xs font-mono text-studioGold">06 // Environments &amp; VFX</span>
@@ -607,7 +607,7 @@
                                 Final Output (Video)
                             </button>
                             <button onclick="toggleProjectPass('windmill', 'before')" id="windmill-tab-before" class="px-3 py-1 rounded-lg text-xs font-semibold text-gray-400 hover:text-white transition-all">
-                                Before / Viewport Pass (Photo)
+                                Before / Viewport Pass (Video)
                             </button>
                         </div>
                     </div>
@@ -636,21 +636,25 @@
                             </div>
                         </div>
 
-                        <!-- Before Photo View -->
+                        <!-- Before Video View -->
                         <div id="windmill-view-before" class="hidden w-full h-full relative">
-                            <img
-                                src="assets/windmill-before.jpg"
-                                alt="Rural Windmill & Lake Viewport Pass"
+                            <video
+                                src="assets/windmill-before.mp4"
                                 class="w-full h-full object-cover cursor-pointer"
-                                onclick="openLightbox('image', 'assets/windmill-before.jpg', 'Rural Windmill & Lake Environment — Before / Viewport Pass')"
+                                controls
+                                autoplay
+                                muted
+                                loop
+                                playsinline
+                                onclick="openLightbox('video', 'assets/windmill-before.mp4', 'Rural Windmill & Lake Environment — Before / Viewport Pass')"
                                 onerror="handleMediaFallback(this)"
-                            />
+                            ></video>
                             <div class="media-fallback hidden absolute inset-0 flex flex-col items-center justify-center p-6 text-center bg-studioBg viewport-grid">
                                 <div class="w-12 h-12 rounded-xl bg-studioElevated border border-studioBorder text-studioGold flex items-center justify-center mb-2.5">
                                     <i class="fa-solid fa-water text-xl"></i>
                                 </div>
-                                <span class="text-xs font-mono px-3 py-1 rounded-lg bg-studioSurface border border-studioBorder text-studioGold">assets/windmill-before.jpg</span>
-                                <p class="text-[11px] text-gray-400 mt-2">Before / Viewport Pass Photo Slot</p>
+                                <span class="text-xs font-mono px-3 py-1 rounded-lg bg-studioSurface border border-studioBorder text-studioGold">assets/windmill-before.mp4</span>
+                                <p class="text-[11px] text-gray-400 mt-2">Before / Viewport Pass Video Slot</p>
                             </div>
                         </div>
 
@@ -674,34 +678,60 @@
                     </div>
                 </article>
 
-                <!-- PROJECT 7: Graphic Design Showcase (graphic-2.jpg) -->
+                <!-- PROJECT 7: Graphic Design Showcase (graphic-1.jpg + graphic-2.jpg) -->
                 <article class="project-card studio-card rounded-2xl overflow-hidden flex flex-col lg:col-span-2" data-category="graphics">
-                    <div class="px-5 py-3.5 bg-studioElevated/60 border-b border-studioBorder flex items-center justify-between gap-2">
+                    <div class="px-5 py-3.5 bg-studioElevated/60 border-b border-studioBorder flex flex-wrap items-center justify-between gap-2">
                         <span class="text-xs font-mono text-studioGold">07 // Graphic Design</span>
-                        <span class="px-3 py-1 rounded-lg text-xs font-semibold bg-studioBg text-studioGold border border-studioBorder">
-                            Final Artwork (Photo)
-                        </span>
+                        <div class="inline-flex rounded-xl bg-studioBg p-1 border border-studioBorder">
+                            <button onclick="toggleProjectPass('graphics', 'final')" id="graphics-tab-final" class="px-3 py-1 rounded-lg text-xs font-semibold bg-studioGold text-black transition-all">
+                                Graphic 01 (Photo)
+                            </button>
+                            <button onclick="toggleProjectPass('graphics', 'before')" id="graphics-tab-before" class="px-3 py-1 rounded-lg text-xs font-semibold text-gray-400 hover:text-white transition-all">
+                                Graphic 02 (Photo)
+                            </button>
+                        </div>
                     </div>
 
                     <div class="grid grid-cols-1 lg:grid-cols-12">
                         <!-- Media Viewport (7 cols on desktop) -->
                         <div class="lg:col-span-7 relative aspect-video bg-studioBg viewport-grid border-b lg:border-b-0 lg:border-r border-studioBorder overflow-hidden group">
-                            <img
-                                src="assets/graphic-2.jpg"
-                                alt="Graphic Design Showcase"
-                                class="w-full h-full object-cover cursor-pointer"
-                                onclick="openLightbox('image', 'assets/graphic-2.jpg', 'Graphic Design Showcase — Final Artwork')"
-                                onerror="handleMediaFallback(this)"
-                            />
-                            <div class="media-fallback hidden absolute inset-0 flex flex-col items-center justify-center p-6 text-center bg-studioBg viewport-grid">
-                                <div class="w-12 h-12 rounded-xl bg-studioElevated border border-studioBorder text-studioGold flex items-center justify-center mb-2.5">
-                                    <i class="fa-solid fa-pen-nib text-xl"></i>
+                            <!-- Graphic 01 View -->
+                            <div id="graphics-view-final" class="w-full h-full relative">
+                                <img
+                                    src="assets/graphic-1.jpg"
+                                    alt="Graphic Design 01"
+                                    class="w-full h-full object-cover cursor-pointer"
+                                    onclick="openLightbox('image', 'assets/graphic-1.jpg', 'Graphic Design Showcase — Graphic 01')"
+                                    onerror="handleMediaFallback(this)"
+                                />
+                                <div class="media-fallback hidden absolute inset-0 flex flex-col items-center justify-center p-6 text-center bg-studioBg viewport-grid">
+                                    <div class="w-12 h-12 rounded-xl bg-studioElevated border border-studioBorder text-studioGold flex items-center justify-center mb-2.5">
+                                        <i class="fa-solid fa-pen-nib text-xl"></i>
+                                    </div>
+                                    <span class="text-xs font-mono px-3 py-1 rounded-lg bg-studioSurface border border-studioBorder text-studioGold">assets/graphic-1.jpg</span>
+                                    <p class="text-[11px] text-gray-400 mt-2">Graphic Design 01 Artwork Slot</p>
                                 </div>
-                                <span class="text-xs font-mono px-3 py-1 rounded-lg bg-studioSurface border border-studioBorder text-studioGold">assets/graphic-2.jpg</span>
-                                <p class="text-[11px] text-gray-400 mt-2">Graphic Design Artwork Slot</p>
                             </div>
 
-                            <button onclick="openLightbox('image', 'assets/graphic-2.jpg', 'Graphic Design Showcase — Final Artwork')" title="Open Full-Screen Lightbox" class="absolute top-3 right-3 z-20 w-9 h-9 rounded-lg bg-studioBg/85 border border-studioBorder text-gray-300 hover:text-studioGold hover:border-studioGold/60 flex items-center justify-center transition-colors">
+                            <!-- Graphic 02 View -->
+                            <div id="graphics-view-before" class="hidden w-full h-full relative">
+                                <img
+                                    src="assets/graphic-2.jpg"
+                                    alt="Graphic Design 02"
+                                    class="w-full h-full object-cover cursor-pointer"
+                                    onclick="openLightbox('image', 'assets/graphic-2.jpg', 'Graphic Design Showcase — Graphic 02')"
+                                    onerror="handleMediaFallback(this)"
+                                />
+                                <div class="media-fallback hidden absolute inset-0 flex flex-col items-center justify-center p-6 text-center bg-studioBg viewport-grid">
+                                    <div class="w-12 h-12 rounded-xl bg-studioElevated border border-studioBorder text-studioGold flex items-center justify-center mb-2.5">
+                                        <i class="fa-solid fa-pen-nib text-xl"></i>
+                                    </div>
+                                    <span class="text-xs font-mono px-3 py-1 rounded-lg bg-studioSurface border border-studioBorder text-studioGold">assets/graphic-2.jpg</span>
+                                    <p class="text-[11px] text-gray-400 mt-2">Graphic Design 02 Artwork Slot</p>
+                                </div>
+                            </div>
+
+                            <button onclick="openActivePassLightbox('graphics')" title="Open Full-Screen Lightbox" class="absolute top-3 right-3 z-20 w-9 h-9 rounded-lg bg-studioBg/85 border border-studioBorder text-gray-300 hover:text-studioGold hover:border-studioGold/60 flex items-center justify-center transition-colors">
                                 <i class="fa-solid fa-expand text-xs"></i>
                             </button>
                         </div>
@@ -714,7 +744,7 @@
                                 </span>
                                 <h3 class="text-xl sm:text-2xl font-bold text-white">Graphic Design Showcase</h3>
                                 <p class="text-sm text-gray-400 leading-relaxed">
-                                    Visual composition crafted with balanced typography, color hierarchy, and layered digital design elements for promotional and brand presentation.
+                                    Visual compositions crafted with balanced typography, color hierarchy, and layered digital design elements for promotional and brand presentation. Switch between Graphic 01 and Graphic 02 above.
                                 </p>
                             </div>
 
@@ -998,7 +1028,8 @@
             iceland: 'final',
             bmw: 'final',
             bloom: 'final',
-            windmill: 'final'
+            windmill: 'final',
+            graphics: 'final'
         };
 
         const projectMediaMap = {
@@ -1016,7 +1047,11 @@
             },
             windmill: {
                 final: { type: 'video', src: 'assets/windmill-final.mp4', title: 'Rural Windmill & Lake Environment — Final Output' },
-                before: { type: 'image', src: 'assets/windmill-before.jpg', title: 'Rural Windmill & Lake Environment — Before / Viewport Pass' }
+                before: { type: 'video', src: 'assets/windmill-before.mp4', title: 'Rural Windmill & Lake Environment — Before / Viewport Pass' }
+            },
+            graphics: {
+                final: { type: 'image', src: 'assets/graphic-1.jpg', title: 'Graphic Design Showcase — Graphic 01' },
+                before: { type: 'image', src: 'assets/graphic-2.jpg', title: 'Graphic Design Showcase — Graphic 02' }
             }
         };
 
